@@ -1,0 +1,8 @@
+{
+  "name": "mimic",
+  "description": "AI skills for mimic: diagnose builds and boots, review and test commits, emulation depth.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Marek Bykowski"
+  }
+}

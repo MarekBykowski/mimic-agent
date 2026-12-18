@@ -1,0 +1,15 @@
+{
+  "name": "mimic",
+  "owner": {
+    "name": "Marek Bykowski"
+  },
+  "description": "Claude Code skills for mimic.",
+  "plugins": [
+    {
+      "name": "mimic",
+      "source": "./.claude",
+      "description": "AI skills for mimic: diagnose builds and boots, review and test commits, emulation depth.",
+      "version": "0.1.0"
+    }
+  ]
+}
