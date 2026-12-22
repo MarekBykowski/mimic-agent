@@ -3,13 +3,13 @@ name: mimic-test-commit
 description: Build, boot and check a commit
 when_to_use: Test one commit of mimic or vendor/bmw in a separate tree - build what it changes, boot, check the boot, give a verdict. Use when the user names a repo and a commit to test.
 category: Code Review & Testing
-argument-hint: REPO COMMIT
+argument-hint: "REPO COMMIT"
 allowed-tools: [Bash, Read, Grep]
 ---
 
 # Test a commit
 
-Arguments: $ARGUMENTS
+Arguments: $ARGUMENTS (Claude Code fills this in; in Copilot, the words after the skill name)
 
 Both are required: `REPO` (MIMIC_REPO or its `vendor/bmw`) and `COMMIT`. If one is missing,
 ask for it; never guess the repo.

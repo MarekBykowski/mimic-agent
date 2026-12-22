@@ -3,13 +3,13 @@ name: mimic-review-commit
 description: Review a commit from its diff
 when_to_use: Assess one commit of mimic or vendor/bmw from its diff alone, without building - what it touches, how risky it is, problems visible in the diff, what to test. Use when the user names a repo and a commit to review; /mimic-test-commit builds and tests it.
 category: Code Review & Testing
-argument-hint: REPO COMMIT
+argument-hint: "REPO COMMIT"
 allowed-tools: [Bash, Read, Grep]
 ---
 
 # Review a commit
 
-Arguments: $ARGUMENTS
+Arguments: $ARGUMENTS (Claude Code fills this in; in Copilot, the words after the skill name)
 
 Both are required: `REPO` (MIMIC_REPO or its `vendor/bmw`, see `mimic-agent.sh config`) and
 `COMMIT`. If one is missing, ask for it; never guess the repo.

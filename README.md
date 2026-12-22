@@ -88,9 +88,12 @@ mimic-agent.sh check
 ## AI skills
 
 Each skill is a folder with a `SKILL.md`. Claude Code reads `.claude/skills/<name>/SKILL.md`; the folder name is the command (`/mimic-diagnose`).
+Made for Claude Code. GitHub Copilot CLI reads the same folder; it does not fill in `$ARGUMENTS`
+and reads outside the project only with `--add-dir`.
 
 ```sh
 claude
+copilot --add-dir BUILD_LOG_DIR     # or Copilot: the logs are outside the project
 ```
 
 Navigation
