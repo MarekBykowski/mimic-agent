@@ -3,13 +3,13 @@ name: mimic-emulation-depth
 description: How deep the emulation goes, what next
 when_to_use: Where each part of the BMW image is cut off from the SoC today (stub, stand-in, our layer on a generic QEMU device, QEMU model of the SoC block) and what the next step deeper would be, like GPIO from PL061 banks to the TLMM model. Use when the user asks how deep the emulation of a subsystem goes, what to emulate next, or plans a deeper-abstraction step.
 category: Development
-argument-hint: [SUBSYSTEM]
+argument-hint: "[SUBSYSTEM]"
 allowed-tools: [Bash, Read, Grep]
 ---
 
 # Emulation depth: where the emulation stops, what comes next
 
-Arguments: $ARGUMENTS (a subsystem, e.g. `gpio`, `i2c`, `video`, `camera`, `scmi`, `smmu`, `display`, `storage`; nothing: all)
+Arguments: $ARGUMENTS (Claude Code fills this in; in Copilot, the words after the skill name) (a subsystem, e.g. `gpio`, `i2c`, `video`, `camera`, `scmi`, `smmu`, `display`, `storage`; nothing: all)
 
 Read-only: read the repositories and logs only. Do not build, change files or try anything: propose
 the next step and ask. Never ask for, store or type a password.

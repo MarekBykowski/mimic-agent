@@ -3,13 +3,13 @@ name: mimic-what-next
 description: Next step in your project
 when_to_use: Walk the user through mimic-agent step by step - see where the project stands (setup, unpack, build, run, check, a change) and give the next step, one at a time. Use when the user starts with mimic-agent, after init, after a build or a failed check, or asks what to do next.
 category: Navigation
-argument-hint: [--all | --watch]
+argument-hint: "[--all | --watch]"
 allowed-tools: [Bash, Read, Grep]
 ---
 
 # What next
 
-Arguments: $ARGUMENTS
+Arguments: $ARGUMENTS (Claude Code fills this in; in Copilot, the words after the skill name)
 
 Find where the project stands and give ONE next step. With `--all`: the whole checklist instead, one line per stage. With `--watch`: wait for the user to start a build or run, then watch it (below).
 

@@ -3,13 +3,13 @@ name: mimic-diagnose
 description: Find why a build or boot failed
 when_to_use: Find why a mimic build or a BMW image boot failed, from the log, and propose a fix. With --boot-log, judge a boot log even when it passed - did the guest finish booting, which PLMS components failed that should not have, what changed against a good boot. Use when mimic-agent.sh build, run or check failed, the user asks why, asks whether a boot was OK, gives a serial.log / console.log / run.out, or asks why a component (qcgpio, videocore, ...) is in FAULT.
 category: Build & Boot Debugging
-argument-hint: [LOG | build | run] [--boot-log] [--ref GOOD_LOG]
+argument-hint: "[LOG | build | run] [--boot-log] [--ref GOOD_LOG]"
 allowed-tools: [Bash, Read, Grep]
 ---
 
 # Diagnose a build or a boot
 
-Arguments: $ARGUMENTS
+Arguments: $ARGUMENTS (Claude Code fills this in; in Copilot, the words after the skill name)
 
 Read-only: read logs and sources only. Do not build, run mkifs or compilers, or try fixes, not even in a temporary folder: propose the test and ask. Do not change sources, build directories, logs or images. Never ask for, store or type a password.
 
