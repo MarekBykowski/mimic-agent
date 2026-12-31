@@ -1,8 +1,15 @@
 # mimic-agent
 
-Build, run and check mimic with Claude Code skills (see [AI skills](#ai-skills)). Docs: [wiki](https://github.com/MarekBykowski/mimic-agent/wiki).
+The tool has two parts: a tool that builds mimic and its image, and an AI agent.
 
-## Install
+The AI agent needs a mimic that is built, runs and passes its checks before it can help with
+building, development and other work in the project.
+
+Docs: [wiki](https://github.com/MarekBykowski/mimic-agent/wiki).
+
+## Install the tool
+
+First, install the tool and its AI skills for mimic.
 
 ```sh
 git clone https://github.com/MarekBykowski/mimic-agent.git ~/mimic-agent
@@ -17,7 +24,9 @@ mimic-agent.sh <tab>
 build   check   config  init    list    run     unpack  update
 ```
 
-## Init
+## Init the project
+
+Then create a project, your working environment for mimic.
 
 `mimic-agent.sh init` creates a project directory, e.g.:
 
@@ -50,7 +59,9 @@ IMAGE=~/Downloads/bmw-b2b-0.1.7.mimic
 QNX_SDP=~/qnx800
 ```
 
-## Run
+## Run it all
+
+### Build and run mimic
 
 ```sh
 cd my-project
@@ -85,15 +96,22 @@ mimic-agent.sh run
 mimic-agent.sh check
 ```
 
-## AI skills
+### Use the AI skills
 
-Each skill is a folder with a `SKILL.md`. Claude Code reads `.claude/skills/<name>/SKILL.md`; the folder name is the command (`/mimic-diagnose`).
-Made for Claude Code. GitHub Copilot CLI reads the same folder; it does not fill in `$ARGUMENTS`
-and reads outside the project only with `--add-dir`.
+Made for Claude Code.
+
+Each skill is a folder with a `SKILL.md`. Claude Code reads `.claude/skills/<name>/SKILL.md`;
+the folder name is the command, e.g. `/mimic-diagnose`.
+
+Start GitHub Copilot CLI with `--add-dir` for the two folders the skills read: the mimic repo
+(code, commits, `vendor/bmw`) and `~/bmw-build` (build and boot logs, images). Without it,
+Copilot reads files and runs commands only in the folder it was started in (`my-project`) and
+asks about every other folder; with `-p` it refuses at once. Copilot does not fill in
+`$ARGUMENTS`: the skills say in words where their arguments are.
 
 ```sh
 claude
-copilot --add-dir BUILD_LOG_DIR     # or Copilot: the logs are outside the project
+copilot --add-dir ~/work/repos/mimic --add-dir ~/bmw-build     # or Copilot
 ```
 
 Navigation
