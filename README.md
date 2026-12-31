@@ -98,16 +98,11 @@ mimic-agent.sh check
 
 ### Use the AI skills
 
-Made for Claude Code.
+Made for Claude Code but should work with Copilot too.
 
-Each skill is a folder with a `SKILL.md`. Claude Code reads `.claude/skills/<name>/SKILL.md`;
-the folder name is the command, e.g. `/mimic-diagnose`.
+Each skill is a folder with a `SKILL.md`. Claude Code reads `.claude/skills/<name>/SKILL.md`; the folder name is the command, e.g. `/mimic-diagnose`.
 
-Start GitHub Copilot CLI with `--add-dir` for the two folders the skills read: the mimic repo
-(code, commits, `vendor/bmw`) and `~/bmw-build` (build and boot logs, images). Without it,
-Copilot reads files and runs commands only in the folder it was started in (`my-project`) and
-asks about every other folder; with `-p` it refuses at once. Copilot does not fill in
-`$ARGUMENTS`: the skills say in words where their arguments are.
+Start GitHub Copilot CLI with `--add-dir` for the two folders the skills read: the mimic repo (code, commits, `vendor/bmw`) and `~/bmw-build` (build and boot logs, images). Without it, Copilot reads files and runs commands only in the folder it was started in (`my-project`) and asks about every other folder; with `-p` it refuses at once. Copilot does not fill in `$ARGUMENTS`: the skills say in words where their arguments are.
 
 ```sh
 claude
